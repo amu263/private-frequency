@@ -1,0 +1,30 @@
+{
+  "name": "私人频率 PRIVATE FREQUENCY",
+  "short_name": "私人频率",
+  "description": "把关注、陪伴、回忆和打 call 调成只属于我的频道。",
+  "lang": "zh-CN",
+  "start_url": "/private-frequency/",
+  "scope": "/private-frequency/",
+  "display": "standalone",
+  "background_color": "#07090D",
+  "theme_color": "#07090D",
+  "icons": [
+    {
+      "src": "/private-frequency/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/private-frequency/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/private-frequency/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

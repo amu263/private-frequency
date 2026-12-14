@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="私人频率 PRIVATE FREQUENCY">
+  <rect width="64" height="64" rx="14" fill="#07090D"/>
+  <path d="M9 9 H46 L55 18 V55 H18 L9 46 Z" fill="#FFB23F"/>
+  <path d="M24 24 H37 L40 27 V40 H27 L24 37 Z" fill="#07090D"/>
+</svg>
